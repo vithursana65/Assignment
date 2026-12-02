@@ -113,7 +113,9 @@ a {
   white-space: nowrap;
 }
 
-.main-nav .active {
+.main-nav .active,
+.main-nav a:hover,
+.main-nav a:focus-visible {
   color: var(--ink);
 }
 
@@ -1694,5 +1696,265 @@ a {
 
   .site-footer nav a {
     font-size: 6px;
+  }
+}
+
+/* Consistent typography scale for the reference-style layout. */
+body {
+  font-size: 12px;
+}
+
+.brand-mark {
+  font-size: 15px;
+}
+
+.brand-name {
+  font-size: 11px;
+}
+
+.brand-name small,
+.main-nav a,
+.account-links a,
+.site-footer nav a {
+  font-size: 10px;
+}
+
+.headline h1 {
+  font-size: clamp(30px, 3.2vw, 52px);
+}
+
+.intro,
+.description,
+.rating,
+.button,
+.eyebrow,
+.season,
+.hero-copy h2,
+.service-intro h2,
+.service-intro>p,
+.service-intro em,
+.promise-card small,
+.promise-card strong,
+.promise-card span,
+.product-info h2,
+.product-info>p:not(.eyebrow),
+.product-actions a,
+.journal-feature h2,
+.journal-feature>p:not(.eyebrow),
+.journal-feature a,
+.journal-story h2,
+.journal-story>p:not(.eyebrow),
+.journal-story strong,
+.journal-story li,
+.look-card small,
+.look-card b,
+.studio-visit .hours,
+.studio-visit>p:not(.eyebrow, .hours),
+.newsletter h2,
+.newsletter>div>p:not(.eyebrow),
+.newsletter input,
+.newsletter button,
+.site-footer {
+  line-height: 1.5;
+}
+
+.intro,
+.description {
+  font-size: 12px;
+}
+
+.eyebrow,
+.season {
+  font-size: 11px;
+}
+
+.season {
+  font-size: 10px;
+}
+
+.hero-copy h2 {
+  font-size: 17px;
+}
+
+.rating,
+.button,
+.quote-controls,
+.ritual-subtitle,
+.fresh-controls i,
+.fresh-controls b {
+  font-size: 10px;
+}
+
+.button {
+  min-height: 34px;
+  min-width: 108px;
+}
+
+.stats strong {
+  font-size: 20px;
+}
+
+.stats span,
+.proof-row cite {
+  font-size: 9px;
+}
+
+.proof-row blockquote p {
+  font-size: 12px;
+}
+
+.quote-mark {
+  font-size: 27px;
+}
+
+.ritual-tile>.eyebrow {
+  font-size: 12px;
+}
+
+.ritual-subtitle {
+  font-size: 11px;
+}
+
+.mini-collection span {
+  font-size: 9px;
+}
+
+.service-intro h2 {
+  font-size: 18px;
+}
+
+.service-intro>p,
+.service-intro em {
+  font-size: 12px;
+}
+
+.promise-card small,
+.promise-card span {
+  font-size: 9px;
+}
+
+.promise-card strong {
+  font-size: 20px;
+}
+
+.new-label,
+.price-label,
+.product-info .eyebrow,
+.product-actions a {
+  font-size: 9px;
+}
+
+.product-info h2 {
+  font-size: 17px;
+}
+
+.product-info>p:not(.eyebrow) {
+  font-size: 11px;
+}
+
+.journal-feature h2 {
+  font-size: 22px;
+}
+
+.journal-feature>p:not(.eyebrow),
+.journal-story>p:not(.eyebrow) {
+  font-size: 11px;
+}
+
+.journal-feature a,
+.journal-story .eyebrow,
+.journal-story strong,
+.journal-story li,
+.look-card small,
+.look-card b {
+  font-size: 9px;
+}
+
+.journal-story h2 {
+  font-size: 15px;
+}
+
+.look-card small {
+  font-size: 9px;
+}
+
+.studio-visit .hours,
+.studio-visit>p:not(.eyebrow, .hours) {
+  font-size: 10px;
+}
+
+.newsletter .eyebrow {
+  font-size: 9px;
+}
+
+.newsletter h2 {
+  font-size: 16px;
+}
+
+.newsletter>div>p:not(.eyebrow),
+.newsletter input {
+  font-size: 11px;
+}
+
+.newsletter button {
+  width: 58px;
+  font-size: 9px;
+}
+
+.newsletter form {
+  height: 28px;
+}
+
+.site-footer,
+.site-footer nav a {
+  font-size: 9px;
+}
+
+@media (max-width: 700px) {
+  .main-nav a,
+  .account-links a {
+    font-size: 9px;
+  }
+
+  .headline h1 {
+    font-size: clamp(22px, 6vw, 34px);
+  }
+
+  .intro,
+  .description,
+  .journal-feature>p:not(.eyebrow),
+  .journal-story>p:not(.eyebrow),
+  .studio-visit>p:not(.eyebrow, .hours) {
+    font-size: 12px;
+  }
+
+  .service-intro>p,
+  .newsletter>div>p:not(.eyebrow) {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .main-nav a {
+    font-size: 8px;
+  }
+
+  .brand-name {
+    font-size: 10px;
+  }
+
+  .headline h1 {
+    font-size: clamp(21px, 7vw, 30px);
+  }
+
+  .eyebrow,
+  .season,
+  .journal-feature a {
+    font-size: 10px;
+  }
+
+  .site-footer,
+  .site-footer nav a {
+    font-size: 8px;
   }
 }

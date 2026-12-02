@@ -8,21 +8,21 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page-frame">
+  <div class="page-frame" id="top">
     <header class="site-header">
       <div class="topbar">
-        <a class="brand" href="#" aria-label="Citra and Co. home">
+        <a class="brand" href="#top" aria-label="Citra and Co. home">
           <span class="brand-mark">C&amp;</span>
           <span class="brand-name">CITRA<br><small>&amp; CO.</small></span>
         </a>
         <nav class="main-nav" aria-label="Main navigation">
-          <a class="active" href="#">Home</a>
-          <a href="#">Shop</a>
-          <a href="#">Collections</a>
-          <a href="#">Journal</a>
-          <a href="#">Studio</a>
-          <a href="#">About</a>
-          <a href="#">Contact</a>
+          <a class="active" href="#top">Home</a>
+          <a href="#shop">Shop</a>
+          <a href="#collections">Collections</a>
+          <a href="#journal">Journal</a>
+          <a href="#studio">Studio</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
         </nav>
         <div class="account-links">
           <a href="#">Sign in</a>
@@ -42,7 +42,7 @@
           <h2>Our signature collection</h2>
           <div class="rating"><span class="rating-dots">● ● ●</span><span>3 finishes</span></div>
           <p class="description">Each vessel is thrown by hand in small batches, glazed in soft mineral whites and peach clay. Pair them with seasonal stems for an effortless still life.</p>
-          <a class="button" href="#">Shop now</a>
+          <a class="button" href="#shop">Shop now</a>
         </div>
         <div class="hero-art still-life" aria-hidden="true">
           <div class="stem-plant hero-plant">
@@ -74,7 +74,7 @@
         </blockquote>
       </section>
 
-      <section class="feature-grid" aria-label="Explore the collection">
+      <section class="feature-grid" id="collections" aria-label="Explore the collection">
         <div class="citrus-tile">
           <div class="citrus-art" aria-hidden="true">
             <span class="citrus-slice slice-one"></span>
@@ -101,7 +101,7 @@
         </div>
       </section>
 
-      <section class="service-row">
+      <section class="service-row" id="about">
         <div class="service-intro">
           <h2>Crafted slowly, <span>delivered warmly</span></h2>
           <p>Every order is wrapped in recycled paper and dried orange peel — a small, fragrant hello from our studio.</p>
@@ -118,7 +118,7 @@
         </div>
       </section>
 
-      <section class="product-showcase">
+      <section class="product-showcase" id="shop">
         <div class="showcase-art" aria-hidden="true">
           <span class="new-label">New</span>
           <span class="price-label">$32</span>
@@ -143,12 +143,12 @@
         </article>
       </section>
 
-      <section class="journal-row">
+      <section class="journal-row" id="journal">
         <article class="journal-feature">
           <p class="eyebrow">The Citra journal</p>
           <h2>Designing for<br>stillness</h2>
           <p>Our journal explores the small details that make a home feel restful — natural light, honest materials and the colour of ripe fruit.</p>
-          <a href="#">Read the journal <span>Styling guide</span></a>
+          <a href="#journal">Read the journal <span>Styling guide</span></a>
         </article>
         <article class="journal-story">
           <p class="eyebrow">Journal · 05 min</p>
@@ -166,14 +166,14 @@
         </aside>
       </section>
 
-      <section class="closing-row">
+      <section class="closing-row" id="studio">
         <div class="studio-visit">
           <p class="eyebrow">Visit our studio</p>
           <p class="hours">Open Thu–Sun · 10am – 6pm</p>
           <p>Come by for tea, browse seconds at studio prices, or book a private pottery session for two.</p>
-          <a class="button" href="#">Book a visit</a>
+          <a class="button" href="#studio">Book a visit</a>
         </div>
-        <div class="newsletter">
+        <div class="newsletter" id="contact">
           <div>
             <p class="eyebrow">The Citra letter</p>
             <h2>Seasonal notes, once a month</h2>
